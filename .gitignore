@@ -1,0 +1,19 @@
+# build output
+build/
+third_party/
+*.vpk
+*.o
+*.elf
+*.velf
+
+# generated or placeholder voice audio (Edge voices are for testing only)
+voice/**/*.wav
+voice/**/*.ogg
+voice/**/*.mp3
+
+# local data and caches
+save/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
