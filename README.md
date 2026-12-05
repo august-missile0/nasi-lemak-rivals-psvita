@@ -8,7 +8,7 @@ A Malaysian night-market card game for the PS Vita. Collect ingredients, cook pa
 
 1. Download `NasiLemakRivals.vpk` from the [Releases](../../releases) page.
 2. Copy it to your Vita and install it with VitaShell.
-3. Saves, settings and player slots are kept in `ux0:data/NasiLemakRivals/`. On first start the game moves any data from the old `ux0:data/NasiLemakCardGame/` folder there automatically.
+3. Saves, settings and player slots are kept in `ux0:data/NasiLemakRivals/`.
 
 ## Features
 
